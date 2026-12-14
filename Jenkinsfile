@@ -1,9 +1,3 @@
-pipleline D 
-FROM python:3.11-slim
-WORKDIR /app
-COPY app.py .
-CMD ["python", "app.py"]
-
 pipeline {
     agent any
 
@@ -46,8 +40,7 @@ pipeline {
     }
 }
 
-A
-print("anilkumar b h")
+
 
 docker run -d -p 5000:5000 --restart=always --name local-registry registry:2
 
