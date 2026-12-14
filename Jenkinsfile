@@ -39,13 +39,3 @@ pipeline {
         }
     }
 }
-
-
-
-docker run -d -p 5000:5000 --restart=always --name local-registry registry:2
-
-http://localhost:5000/v2/student-demo-app/tags/list
-
-'C:\\Users\\VVCE\\AppData\\Local\\Programs\\Python\\Python311\\python.exe test.py'
-
-docker pull localhost:5000/anil-demo-app:1
